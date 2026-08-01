@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/modernist-defc605f-e308-427b-aeca-4a16831f6ce1/styles.css">
+  <script src="./image-slot.js"></script>
+  <style>
+    a.footlink { color: var(--color-bg); }
+    a.footlink:hover { color: var(--color-accent-300); }
+  </style>
+</helmet>
+
+<div style="max-width:1200px;margin:0 auto;background:var(--color-bg)">
+
+  <nav class="nav">
+    <span class="nav-brand">Nidaros Verktøy</span>
+    <a href="Forside.dc.html" aria-current="page">Hjem</a>
+    <a href="Produkter.dc.html">Verktøy</a>
+    <a href="Kontakt.dc.html">Kontakt</a>
+    <a class="btn btn-primary" href="Kontakt.dc.html" style="margin-left:var(--space-2)">Book nå</a>
+  </nav>
+
+  <section style="display:grid;grid-template-columns:1.1fr 1fr;gap:var(--space-8);padding:var(--space-8) var(--space-4);align-items:center">
+    <div>
+      <p class="tag tag-outline" style="margin-bottom:var(--space-4)">Trondheim &amp; omegn</p>
+      <h1 style="font-size:56px;max-width:11ch">Trenger du et Dewalt-verktøy i helga?</h1>
+      <p style="font-size:18px;max-width:46ch;opacity:0.85">Vi er et par i Trondheim som leier ut Dewalt-utstyr til folk som deg — hobbysnekkeren, hytteeieren, han som endelig skal bygge terrassen. Book via nettsiden og plukk opp det du trenger. Fort gjort, ingen kø.</p>
+      <div style="display:flex;gap:var(--space-3);margin-top:var(--space-6)">
+        <a class="btn btn-primary" href="Kontakt.dc.html">Book nå</a>
+        <a class="btn btn-secondary" href="Produkter.dc.html">Se alt utstyret</a>
+      </div>
+    </div>
+    <image-slot id="hero-img" shape="rect" class="grayscale" placeholder="Bilde av verktøy/eier" style="width:100%;aspect-ratio:4/3"></image-slot>
+  </section>
+
+  <hr class="hr" style="margin:0 var(--space-4)">
+
+  <section style="padding:var(--space-8) var(--space-4)">
+    <h6 style="color:var(--color-accent-700)">Slik fungerer det</h6>
+    <h2 style="margin-bottom:var(--space-6)">Tre steg, så er du i gang</h2>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-6)">
+      <div>
+        <div style="font-family:var(--font-heading);font-weight:800;font-size:40px;color:var(--color-accent)">01</div>
+        <h4>Ta kontakt</h4>
+        <p class="text-muted">Ring, sms eller send oss en melding om hva du trenger og når.</p>
+      </div>
+      <div>
+        <div style="font-family:var(--font-heading);font-weight:800;font-size:40px;color:var(--color-accent)">02</div>
+        <h4>Hent verktøyet</h4>
+        <p class="text-muted">Stikk innom lageret vårt i Trondheim — vi viser deg hvordan det brukes.</p>
+      </div>
+      <div>
+        <div style="font-family:var(--font-heading);font-weight:800;font-size:40px;color:var(--color-accent)">03</div>
+        <h4>Lever tilbake</h4>
+        <p class="text-muted">Ferdig med jobben? Lever tilbake — rent og enkelt. Ingen skjulte gebyrer.</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="hr" style="margin:0 var(--space-4)">
+
+  <section style="padding:var(--space-8) var(--space-4)">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:var(--space-6)">
+      <div>
+        <h6 style="color:var(--color-accent-700)">Utvalg</h6>
+        <h2>Noe av det folk leier mest</h2>
+      </div>
+      <a class="btn btn-ghost" href="Produkter.dc.html">Se hele utvalget →</a>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-4)">
+      <div class="card elev-sm">
+        <image-slot id="card-sliper" class="grayscale" shape="rect" placeholder="Vinkelsliper" style="width:100%;aspect-ratio:4/3"></image-slot>
+        <p class="card-kicker">Sliping</p>
+        <h4 class="card-title">Vinkelsliper 125mm</h4>
+        <p class="card-body">18V XR Brushless. Kutt og sliping i metall og stein.</p>
+        <p class="card-meta">kr 249/dag · kr 399/helg</p>
+      </div>
+      <div class="card elev-sm">
+        <image-slot id="card-kjedesag" class="grayscale" shape="rect" placeholder="Kjedesag" style="width:100%;aspect-ratio:4/3"></image-slot>
+        <p class="card-kicker">Hage</p>
+        <h4 class="card-title">Kjedesag 18V 30cm</h4>
+        <p class="card-body">Lett og rask for kapping av ved og hagearbeid.</p>
+        <p class="card-meta">kr 299/dag · kr 449/helg</p>
+      </div>
+      <div class="card elev-sm">
+        <image-slot id="card-stikksag" class="grayscale" shape="rect" placeholder="Stikksag" style="width:100%;aspect-ratio:4/3"></image-slot>
+        <p class="card-kicker">Kutting</p>
+        <h4 class="card-title">Stikksag DCS335N</h4>
+        <p class="card-body">Presise, kurvede kutt i tre og plater.</p>
+        <p class="card-meta">kr 249/dag · kr 399/helg</p>
+      </div>
+      <div class="card elev-sm">
+        <image-slot id="card-boreskru" class="grayscale" shape="rect" placeholder="Boreskrutrekker" style="width:100%;aspect-ratio:4/3"></image-slot>
+        <p class="card-kicker">Allround</p>
+        <h4 class="card-title">Boreskrutrekker DCD790</h4>
+        <p class="card-body">Den du griper til for det meste — bor og skru.</p>
+        <p class="card-meta">kr 249/dag · kr 399/helg</p>
+      </div>
+    </div>
+  </section>
+
+  <hr class="hr" style="margin:0 var(--space-4)">
+
+  <section style="display:grid;grid-template-columns:1fr 1.3fr;gap:var(--space-8);padding:var(--space-8) var(--space-4);align-items:center">
+    <image-slot id="owner-img" class="grayscale" shape="rect" placeholder="Bilde av eier" style="width:100%;aspect-ratio:1/1"></image-slot>
+    <div>
+      <h6 style="color:var(--color-accent-700)">Lokalt og personlig</h6>
+      <h2>Vi kjenner Trondheim, og vi kjenner verktøyet</h2>
+      <p style="font-size:16px;max-width:52ch;opacity:0.85">Nidaros Verktøy er ikke noe stort utleiekjede — det er oss, og lageret vårt her i byen. Trenger du råd om hvilket verktøy som passer jobben din, eller vil du bare ha en verktøy å låne en helg? Ta kontakt, så fikser vi det sammen.</p>
+      <div style="display:flex;gap:var(--space-6);margin-top:var(--space-4)">
+        <div>
+          <div style="font-family:var(--font-heading);font-weight:800;font-size:28px">10+ år</div>
+          <p class="text-muted" style="margin:0">i bransjen</p>
+        </div>
+        <div>
+          <div style="font-family:var(--font-heading);font-weight:800;font-size:28px">100%</div>
+          <p class="text-muted" style="margin:0">ekte Dewalt</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--color-text);color:var(--color-bg);padding:var(--space-8) var(--space-4);display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-4)">
+    <div>
+      <div class="nav-brand" style="margin-bottom:var(--space-2)">Nidaros Verktøy</div>
+      <p style="opacity:0.75;max-width:32ch">Dewalt-utleie for hobbybrukere i Trondheim. Enkelt, personlig, ingen kødd.</p>
+    </div>
+    <div>
+      <h6 style="color:var(--color-accent-2-300)">Sider</h6>
+      <p style="display:flex;flex-direction:column;gap:var(--space-2)">
+        <a class="footlink" href="Forside.dc.html">Hjem</a>
+        <a class="footlink" href="Produkter.dc.html">Verktøy</a>
+        <a class="footlink" href="Kontakt.dc.html">Kontakt</a>
+      </p>
+    </div>
+    <div>
+      <h6 style="color:var(--color-accent-2-300)">Kontakt</h6>
+      <p style="opacity:0.85">Tlf: 900 00 000<br>post@nidarosverktoy.no</p>
+    </div>
+    <div>
+      <h6 style="color:var(--color-accent-2-300)">Åpent</h6>
+      <p style="opacity:0.85">Man–fre 16–19<br>Lør 10–14</p>
+    </div>
+  </section>
+
+</div>
+
+</x-dc>
+</body>
+</html>

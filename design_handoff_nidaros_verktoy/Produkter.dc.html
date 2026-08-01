@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/modernist-defc605f-e308-427b-aeca-4a16831f6ce1/styles.css">
+  <script src="./image-slot.js"></script>
+  <style>
+    a.footlink { color: var(--color-bg); }
+    a.footlink:hover { color: var(--color-accent-300); }
+  </style>
+</helmet>
+
+<div style="max-width:1200px;margin:0 auto;background:var(--color-bg)">
+
+  <nav class="nav">
+    <span class="nav-brand">Nidaros Verktøy</span>
+    <a href="Forside.dc.html">Hjem</a>
+    <a href="Produkter.dc.html" aria-current="page">Verktøy</a>
+    <a href="Kontakt.dc.html">Kontakt</a>
+    <a class="btn btn-primary" href="Kontakt.dc.html" style="margin-left:var(--space-2)">Book nå</a>
+  </nav>
+
+  <section style="padding:var(--space-8) var(--space-4) var(--space-4)">
+    <p class="tag tag-outline">12 stk på lager</p>
+    <h1 style="margin-top:var(--space-3)">Alt utstyret vårt</h1>
+    <p style="font-size:17px;max-width:56ch;opacity:0.85">Ekte Dewalt, godt vedlikeholdt. Priser er per dag og per helg (fre–søn). Usikker på hva du trenger? Bare ring — vi hjelper deg å velge riktig verktøy.</p>
+  </section>
+
+  <hr class="hr" style="margin:0 var(--space-4)">
+
+  <section style="padding:var(--space-6) var(--space-4);display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-4)">
+
+    <div class="card elev-sm">
+      <image-slot id="p-sliper" class="grayscale" shape="rect" placeholder="Vinkelsliper" style="width:100%;aspect-ratio:4/3"></image-slot>
+      <p class="card-kicker">Sliping</p>
+      <h4 class="card-title">Vinkelsliper 125mm</h4>
+      <p class="card-body">18V XR Brushless. Kutt og sliping i metall og stein.</p>
+      <p class="card-meta">kr 249/dag · kr 399/helg</p>
+      <a class="btn btn-block btn-secondary" href="Kontakt.dc.html">Book nå</a>
+    </div>
+
+    <div class="card elev-sm">
+      <image-slot id="p-kjedesag" class="grayscale" shape="rect" placeholder="Kjedesag" style="width:100%;aspect-ratio:4/3"></image-slot>
+      <p class="card-kicker">Hage</p>
+      <h4 class="card-title">Kjedesag 18V 30cm</h4>
+      <p class="card-body">Lett og rask for kapping av ved og hagearbeid.</p>
+      <p class="card-meta">kr 299/dag · kr 449/helg</p>
+      <a class="btn btn-block btn-secondary" href="Kontakt.dc.html">Book nå</a>
+    </div>
+
+    <div class="card elev-sm">
+      <image-slot id="p-flexvolt" class="grayscale" shape="rect" placeholder="Flexvolt-batteri" style="width:100%;aspect-ratio:4/3"></image-slot>
+      <p class="card-kicker">Tilbehør</p>
+      <h4 class="card-title">Flexvolt-batteri (DCB547)</h4>
+      <p class="card-body">Ekstra kraft og brukstid til 54V-verktøyet.</p>
+      <p class="card-meta">kr 79/dag · kr 149/helg</p>
+      <a class="btn btn-block btn-secondary" href="Kontakt.dc.html">Book nå</a>
+    </div>
+
+    <div class="card elev-sm">
+      <image-slot id="p-veggsliper" class="grayscale" shape="rect" placeholder="Veggsliper" style="width:100%;aspect-ratio:4/3"></image-slot>
+      <p class="card-kicker">Sliping</p>
+      <h4 class="card-title">Veggsliper (DCE800N-XJ)</h4>
+      <p class="card-body">Sliping av vegg og betong, med støvavsug.</p>
+      <p class="card-meta">kr 299/dag · kr 449/helg</p>
+      <a class="btn btn-block btn-secondary" href="Kontakt.dc.html">Book nå</a>
+    </div>
+
+    <div class="card elev-sm">
+      <image-slot id="p-avsug" class="grayscale" shape="rect" placeholder="Støvavsugadapter" style="width:100%;aspect-ratio:4/3"></image-slot>
+      <p class="card-kicker">Tilbehør</p>
+      <h4 class="card-title">Støvavsugadapter 35mm</h4>
+      <p class="card-body">Koble verktøyet til støvsugeren — holder det ryddig.</p>
+      <p class="card-meta">kr 79/dag · kr 149/helg</p>
+      <a class="btn btn-block btn-secondary" href="Kontakt.dc.html">Book nå</a>
+    </div>
+
+    <div class="card elev-sm">
+      <image-slot id="p-stikksag" class="grayscale" shape="rect" placeholder="Stikksag" style="width:100%;aspect-ratio:4/3"></image-slot>
+      <p class="card-kicker">Kutting</p>
+      <h4 class="card-title">Stikksag (DCS335N)</h4>
+      <p class="card-body">Presise, kurvede kutt i tre og plater.</p>
+      <p class="card-meta">kr 249/dag · kr 399/helg</p>
+      <a class="btn btn-block btn-secondary" href="Kontakt.dc.html">Book nå</a>
+    </div>
+
+    <div class="card elev-sm">
+      <image-slot id="p-overfres" class="grayscale" shape="rect" placeholder="Overfres/kantfres" style="width:100%;aspect-ratio:4/3"></image-slot>
+      <p class="card-kicker">Finish</p>
+      <h4 class="card-title">Overfres/kantfres (D26204-QS)</h4>
+      <p class="card-body">Kanter og spor i tre — for den finere jobben.</p>
+      <p class="card-meta">kr 249/dag · kr 399/helg</p>
+      <a class="btn btn-block btn-secondary" href="Kontakt.dc.html">Book nå</a>
+    </div>
+
+    <div class="card elev-sm">
+      <image-slot id="p-dykksag" class="grayscale" shape="rect" placeholder="Dykksag/senkesag" style="width:100%;aspect-ratio:4/3"></image-slot>
+      <p class="card-kicker">Kutting</p>
+      <h4 class="card-title">Dykksag/senkesag 54V (DCS520NT)</h4>
+      <p class="card-body">Rette, presise kutt — for den som skal bygge terrasse.</p>
+      <p class="card-meta">kr 299/dag · kr 449/helg</p>
+      <a class="btn btn-block btn-secondary" href="Kontakt.dc.html">Book nå</a>
+    </div>
+
+    <div class="card elev-sm">
+      <image-slot id="p-spikerpistol" class="grayscale" shape="rect" placeholder="Spikerpistol" style="width:100%;aspect-ratio:4/3"></image-slot>
+      <p class="card-kicker">Snekring</p>
+      <h4 class="card-title">Spikerpistol/dykkertpistol (DCN660)</h4>
+      <p class="card-body">Rask montering av lister og panel.</p>
+      <p class="card-meta">kr 249/dag · kr 399/helg</p>
+      <a class="btn btn-block btn-secondary" href="Kontakt.dc.html">Book nå</a>
+    </div>
+
+    <div class="card elev-sm">
+      <image-slot id="p-eksenter" class="grayscale" shape="rect" placeholder="Eksentersliper" style="width:100%;aspect-ratio:4/3"></image-slot>
+      <p class="card-kicker">Finish</p>
+      <h4 class="card-title">Eksentersliper (DCW210)</h4>
+      <p class="card-body">Finpuss av overflater før maling og lakk.</p>
+      <p class="card-meta">kr 249/dag · kr 399/helg</p>
+      <a class="btn btn-block btn-secondary" href="Kontakt.dc.html">Book nå</a>
+    </div>
+
+    <div class="card elev-sm">
+      <image-slot id="p-hovel" class="grayscale" shape="rect" placeholder="Høvel" style="width:100%;aspect-ratio:4/3"></image-slot>
+      <p class="card-kicker">Finish</p>
+      <h4 class="card-title">Høvel (DCP580)</h4>
+      <p class="card-body">Høvling av dører og lister.</p>
+      <p class="card-meta">kr 249/dag · kr 399/helg</p>
+      <a class="btn btn-block btn-secondary" href="Kontakt.dc.html">Book nå</a>
+    </div>
+
+    <div class="card elev-sm">
+      <image-slot id="p-boreskru" class="grayscale" shape="rect" placeholder="Boreskrutrekker" style="width:100%;aspect-ratio:4/3"></image-slot>
+      <p class="card-kicker">Allround</p>
+      <h4 class="card-title">Boreskrutrekker (DCD790)</h4>
+      <p class="card-body">Den du griper til for det meste — bor og skru.</p>
+      <p class="card-meta">kr 249/dag · kr 399/helg</p>
+      <a class="btn btn-block btn-secondary" href="Kontakt.dc.html">Book nå</a>
+    </div>
+
+  </section>
+
+  <section style="background:var(--color-text);color:var(--color-bg);padding:var(--space-8) var(--space-4);display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-4)">
+    <div>
+      <div class="nav-brand" style="margin-bottom:var(--space-2)">Nidaros Verktøy</div>
+      <p style="opacity:0.75;max-width:32ch">Dewalt-utleie for hobbybrukere i Trondheim. Enkelt, personlig, ingen kødd.</p>
+    </div>
+    <div>
+      <h6 style="color:var(--color-accent-2-300)">Sider</h6>
+      <p style="display:flex;flex-direction:column;gap:var(--space-2)">
+        <a class="footlink" href="Forside.dc.html">Hjem</a>
+        <a class="footlink" href="Produkter.dc.html">Verktøy</a>
+        <a class="footlink" href="Kontakt.dc.html">Kontakt</a>
+      </p>
+    </div>
+    <div>
+      <h6 style="color:var(--color-accent-2-300)">Kontakt</h6>
+      <p style="opacity:0.85">Tlf: 900 00 000<br>post@nidarosverktoy.no</p>
+    </div>
+    <div>
+      <h6 style="color:var(--color-accent-2-300)">Åpent</h6>
+      <p style="opacity:0.85">Man–fre 16–19<br>Lør 10–14</p>
+    </div>
+  </section>
+
+</div>
+
+</x-dc>
+</body>
+</html>

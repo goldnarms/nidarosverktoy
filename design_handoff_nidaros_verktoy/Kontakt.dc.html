@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/modernist-defc605f-e308-427b-aeca-4a16831f6ce1/styles.css">
+  <style>
+    a.footlink { color: var(--color-bg); }
+    a.footlink:hover { color: var(--color-accent-300); }
+  </style>
+</helmet>
+
+<div style="max-width:1200px;margin:0 auto;background:var(--color-bg)">
+
+  <nav class="nav">
+    <span class="nav-brand">Nidaros Verktøy</span>
+    <a href="Forside.dc.html">Hjem</a>
+    <a href="Produkter.dc.html">Verktøy</a>
+    <a href="Kontakt.dc.html" aria-current="page">Kontakt</a>
+    <a class="btn btn-primary" href="Kontakt.dc.html" style="margin-left:var(--space-2)">Book nå</a>
+  </nav>
+
+  <section style="padding:var(--space-8) var(--space-4) var(--space-4)">
+    <h6 style="color:var(--color-accent-700)">Book nå</h6>
+    <h1>Si ifra hva du trenger, så fikser vi resten</h1>
+    <p style="font-size:17px;max-width:56ch;opacity:0.85">Ring, sms eller send skjemaet under. Vi svarer som regel samme dag — vi er tross alt bare to stykker.</p>
+  </section>
+
+  <hr class="hr" style="margin:0 var(--space-4)">
+
+  <section style="padding:var(--space-8) var(--space-4);display:grid;grid-template-columns:1fr 1fr;gap:var(--space-8)">
+
+    <form style="display:flex;flex-direction:column;gap:var(--space-4)" onsubmit="event.preventDefault()">
+      <div class="field">
+        <label for="navn">Navn</label>
+        <input class="input" id="navn" type="text" placeholder="Ola Nordmann">
+      </div>
+      <div class="field">
+        <label for="tlf">Telefon</label>
+        <input class="input" id="tlf" type="tel" placeholder="900 00 000">
+      </div>
+      <div class="field">
+        <label for="verktoy">Hvilket verktøy trenger du?</label>
+        <input class="input" id="verktoy" type="text" placeholder="F.eks. dykksag eller kjedesag">
+      </div>
+      <div class="field">
+        <label for="melding">Når trenger du det?</label>
+        <textarea class="input" id="melding" placeholder="F.eks. denne helgen, fredag til søndag"></textarea>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit">Book nå</button>
+      <p class="text-muted" style="font-size:12px">Dette er en demo — bruk telefon eller e-post under for å faktisk booke.</p>
+    </form>
+
+    <div style="display:flex;flex-direction:column;gap:var(--space-6)">
+      <div class="card elev-sm">
+        <p class="card-kicker">Ring eller sms</p>
+        <h3 class="card-title">900 00 000</h3>
+        <p class="card-body">Vi svarer helst på telefon — raskest vei til svar.</p>
+      </div>
+      <div class="card elev-sm">
+        <p class="card-kicker">E-post</p>
+        <h3 class="card-title">post@nidarosverktoy.no</h3>
+        <p class="card-body">Send oss en melding, så booker vi utstyret til deg.</p>
+      </div>
+      <div class="card elev-sm">
+        <p class="card-kicker">Hent utstyret</p>
+        <h3 class="card-title">Lageret vårt, Trondheim</h3>
+        <p class="card-body">Man–fre 16–19, lør 10–14. Andre tider? Bare spør.</p>
+      </div>
+    </div>
+
+  </section>
+
+  <section style="background:var(--color-text);color:var(--color-bg);padding:var(--space-8) var(--space-4);display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-4)">
+    <div>
+      <div class="nav-brand" style="margin-bottom:var(--space-2)">Nidaros Verktøy</div>
+      <p style="opacity:0.75;max-width:32ch">Dewalt-utleie for hobbybrukere i Trondheim. Enkelt, personlig, ingen kødd.</p>
+    </div>
+    <div>
+      <h6 style="color:var(--color-accent-2-300)">Sider</h6>
+      <p style="display:flex;flex-direction:column;gap:var(--space-2)">
+        <a class="footlink" href="Forside.dc.html">Hjem</a>
+        <a class="footlink" href="Produkter.dc.html">Verktøy</a>
+        <a class="footlink" href="Kontakt.dc.html">Kontakt</a>
+      </p>
+    </div>
+    <div>
+      <h6 style="color:var(--color-accent-2-300)">Kontakt</h6>
+      <p style="opacity:0.85">Tlf: 900 00 000<br>post@nidarosverktoy.no</p>
+    </div>
+    <div>
+      <h6 style="color:var(--color-accent-2-300)">Åpent</h6>
+      <p style="opacity:0.85">Man–fre 16–19<br>Lør 10–14</p>
+    </div>
+  </section>
+
+</div>
+
+</x-dc>
+</body>
+</html>
